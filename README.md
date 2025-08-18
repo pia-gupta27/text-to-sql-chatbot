@@ -9,7 +9,7 @@ Architecture Diagrams -->
 
 - Image Generation on news
 
-  <img width="1642" height="1542" alt="crystal_diagram_news drawio" src="https://github.com/user-attachments/assets/157c5036-adda-45e6-9584-629f81ea1bd1" />
+  <img width="1643" height="1543" alt="crystal_diagram_latest1 drawio" src="https://github.com/user-attachments/assets/be27cfb4-28ca-4438-973f-091a3aa29b97" />
 
 
 - Advanced RAG
